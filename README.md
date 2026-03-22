@@ -128,6 +128,46 @@ After task breakdown, Pool Party renders the dependency graph in your terminal:
 
 ## Installation
 
-```bash
-cc --plugin-dir /path/to/pool-party
+### From GitHub (recommended)
+
+Add the repository as a plugin marketplace, then install:
+
 ```
+/plugin marketplace add dylanOshima/pool-party
+/plugin install pool-party@pool-party
+```
+
+To install for a specific project only, add `--scope project`:
+
+```
+/plugin install pool-party@pool-party --scope project
+```
+
+### From a local clone
+
+```bash
+git clone https://github.com/dylanOshima/pool-party.git
+```
+
+Then either install via the plugin system:
+
+```
+/plugin marketplace add /path/to/pool-party
+/plugin install pool-party@pool-party
+```
+
+Or load it for a single session with the `--plugin-dir` flag:
+
+```bash
+claude --plugin-dir /path/to/pool-party
+```
+
+### After installation
+
+Reload plugins to activate without restarting:
+
+```
+/reload-plugins
+```
+
+Then run `/pool-party <feature description>` to get started.
